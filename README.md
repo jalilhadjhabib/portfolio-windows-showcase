@@ -2,7 +2,7 @@
 
 An interactive portfolio that presents my project work, experience and CVs in a Windows 11-inspired desktop interface.
 
-[Professional portfolio](https://jalilhadjhabib.com/) · [Interactive desktop](https://jalilhadjhabib.com/desktop/)
+[Open the portfolio](https://jalilhadjhabib.com/)
 
 ## What it does
 
@@ -20,4 +20,4 @@ I designed and built the portfolio and maintain its content and deployment.
 
 ## Demo
 
-The professional site presents selected work and experience in a conventional web layout. The interactive desktop opens at a separate URL. Open its lock screen and select **Discover my profile** or **Découvrir mon profil** to enter the desktop.
+On the public site, open the lock screen and select **Discover my profile** or **Découvrir mon profil** to enter the desktop.
