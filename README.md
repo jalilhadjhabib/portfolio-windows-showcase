@@ -21,3 +21,9 @@ I designed and built the portfolio and maintain its content and deployment.
 ## Demo
 
 On the public site, open the lock screen and select **Discover my profile** or **Découvrir mon profil** to enter the desktop.
+
+## Screenshots
+
+<img src="assets/showcase/desktop.jpg" alt="Windows-inspired lock screen" width="720">
+
+<img src="assets/showcase/open.jpg" alt="Interactive desktop with the Start menu and terminal" width="720">
