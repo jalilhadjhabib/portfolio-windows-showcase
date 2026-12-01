@@ -28,8 +28,6 @@ I designed and built the desktop, its apps and its deployment, and I maintain it
 <p align="center"><img src="assets/screens/chrome-desktop.webp" width="88%" alt="Chrome new tab with project tiles"></p>
 <p align="center"><img src="assets/screens/terminal-desktop.webp" width="88%" alt="Terminal running winfetch"></p>
 <p align="center"><img src="assets/screens/paint-desktop.webp" width="88%" alt="Paint with the Windows 11 ribbon"></p>
-<p align="center"><img src="assets/screens/settings-desktop.webp" width="88%" alt="Settings, personalization page"></p>
-<p align="center"><img src="assets/screens/about-dark-desktop.webp" width="88%" alt="About app in dark theme"></p>
 
 ## On mobile
 
