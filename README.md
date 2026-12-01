@@ -21,18 +21,24 @@ Static HTML, CSS and JavaScript. Profile and project data live in one data file 
 
 I designed and built the desktop, its apps and its deployment, and I maintain its content.
 
-## Screenshots
+## Desktop
 
-<img src="assets/showcase/about.jpg" alt="About app styled like Windows 11 Settings" width="720">
+<p align="center"><img src="assets/screens/start-desktop.webp" width="88%" alt="Windows 11 desktop with the Start menu open"></p>
+<p align="center"><img src="assets/screens/about-desktop.webp" width="88%" alt="About app styled like Windows 11 Settings"></p>
+<p align="center"><img src="assets/screens/chrome-desktop.webp" width="88%" alt="Chrome new tab with project tiles"></p>
+<p align="center"><img src="assets/screens/terminal-desktop.webp" width="88%" alt="Terminal running winfetch"></p>
+<p align="center"><img src="assets/screens/paint-desktop.webp" width="88%" alt="Paint with the Windows 11 ribbon"></p>
+<p align="center"><img src="assets/screens/settings-desktop.webp" width="88%" alt="Settings, personalization page"></p>
+<p align="center"><img src="assets/screens/about-dark-desktop.webp" width="88%" alt="About app in dark theme"></p>
 
-<img src="assets/showcase/experience.jpg" alt="Experience app with the current role and internships" width="720">
+## On mobile
 
-<img src="assets/showcase/projects.jpg" alt="Portfolio app styled like the Microsoft Store library" width="720">
+<p align="center">
+  <img src="assets/screens/lock-mobile.webp" width="30%" alt="Lock screen on mobile">
+  <img src="assets/screens/start-mobile.webp" width="30%" alt="Start menu on mobile">
+  <img src="assets/screens/projects-mobile.webp" width="30%" alt="Portfolio app on mobile">
+</p>
 
-<img src="assets/showcase/skills.jpg" alt="Skills app with category filters" width="720">
-
-<img src="assets/showcase/contact.jpg" alt="Contact app styled like Outlook" width="720">
-
-<img src="assets/showcase/paint.jpg" alt="Paint with the Windows 11 ribbon" width="720">
+<sub>Screenshots of the live site.</sub>
 
 This repository is a public showcase: it documents the project and does not contain the application source code.
