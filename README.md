@@ -23,18 +23,18 @@ I designed and built the desktop, its apps and its deployment, and I maintain it
 
 ## Desktop
 
-<p align="center"><img src="assets/screens/start-desktop.webp" width="88%" alt="Windows 11 desktop with the Start menu open"></p>
-<p align="center"><img src="assets/screens/about-desktop.webp" width="88%" alt="About app styled like Windows 11 Settings"></p>
-<p align="center"><img src="assets/screens/chrome-desktop.webp" width="88%" alt="Chrome new tab with project tiles"></p>
-<p align="center"><img src="assets/screens/terminal-desktop.webp" width="88%" alt="Terminal running winfetch"></p>
-<p align="center"><img src="assets/screens/paint-desktop.webp" width="88%" alt="Paint with the Windows 11 ribbon"></p>
+<p align="center"><img src="assets/screens/win-start-desktop.webp" width="88%" alt="Windows 11 desktop with the Start menu open"></p>
+<p align="center"><img src="assets/screens/win-about-desktop.webp" width="88%" alt="About app styled like Windows 11 Settings"></p>
+<p align="center"><img src="assets/screens/win-chrome-desktop.webp" width="88%" alt="Chrome new tab with project tiles"></p>
+<p align="center"><img src="assets/screens/win-terminal-desktop.webp" width="88%" alt="Terminal running winfetch"></p>
+<p align="center"><img src="assets/screens/win-paint-desktop.webp" width="88%" alt="Paint with the Windows 11 ribbon"></p>
 
 ## On mobile
 
 <p align="center">
-  <img src="assets/screens/lock-mobile.webp" width="30%" alt="Lock screen on mobile">
-  <img src="assets/screens/start-mobile.webp" width="30%" alt="Start menu on mobile">
-  <img src="assets/screens/projects-mobile.webp" width="30%" alt="Portfolio app on mobile">
+  <img src="assets/screens/win-lock-mobile.webp" width="30%" alt="Lock screen on mobile">
+  <img src="assets/screens/win-start-mobile.webp" width="30%" alt="Start menu on mobile">
+  <img src="assets/screens/win-projects-mobile.webp" width="30%" alt="Portfolio app on mobile">
 </p>
 
 <sub>Screenshots of the live site.</sub>
